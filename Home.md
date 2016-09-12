@@ -1,1 +1,1 @@
-# Wel# # # come to the bar2sheep wiki!
+# Welcome to the bar2sheep wiki!
